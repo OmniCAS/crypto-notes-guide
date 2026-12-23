@@ -1,0 +1,6 @@
+/upstream/
+/node_modules/
+/dist/
+.DS_Store
+.dist-build-*/
+.dist-old-*/

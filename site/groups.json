@@ -1,0 +1,18 @@
+{
+  "order": ["applied", "encryption", "cryptography", "mathematics"],
+  "groups": {
+    "applied": {
+      "name": "应用", "short": "应用", "en": "Applied notes", "question": "后量子密码怎样落到真实系统里",
+      "color": "copper",
+      "sections": [
+        {"title": "门限签名与秘密共享", "en": "Threshold signing and secret sharing", "notes": ["000001", "000006", "000008", "000010", "000009"]},
+        {"title": "更快的实现", "en": "Faster implementations", "notes": ["000002", "000003", "000004", "000016"]},
+        {"title": "协议与迁移", "en": "Protocols and migration", "notes": ["000005", "000011", "000012", "000013"]},
+        {"title": "标准、处理器与机器码上的证明", "en": "Standards, processors and proofs on machine code", "notes": ["000007", "000014", "000015"]}
+      ]
+    },
+    "encryption": {"name": "第一组", "short": "公钥加密需要什么", "en": "What public-key encryption needs", "question": "公钥加密到底需要什么样的难题", "color": "teal"},
+    "cryptography": {"name": "第二组", "short": "密码工具的证明", "en": "Proofs about the standard tools of cryptography", "question": "常用的密码工具，能证明到多安全", "color": "blue"},
+    "mathematics": {"name": "第三组", "short": "什么难算", "en": "What is hard to compute, and what is not", "question": "什么难算，什么不难算", "color": "violet"}
+  }
+}
