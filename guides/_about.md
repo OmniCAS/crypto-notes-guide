@@ -23,6 +23,10 @@ title: 关于本站
 3. 对比新旧数据，列出新增和改动的笔记，只重写这些篇的导读；
 4. `npm run build` 生成静态页面，检查后发布。
 
+## 本站的源码
+
+本站的脚本、数据、中文标题和导读都在 [github.com/OmniCAS/crypto-notes-guide](https://github.com/OmniCAS/crypto-notes-guide)。
+
 ## 勘误
 
 上游不接受 issue 和 PR，所以发现的问题只记在本站：写进对应笔记的导读，在“怎么看这个结论”一栏说明。

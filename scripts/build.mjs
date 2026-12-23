@@ -160,7 +160,7 @@ ${home ? '' : `<aside class="side">${toc(up, cur)}</aside>`}
 <main class="main">${body(up)}</main>
 ${aside ? `<aside class="rail">${aside(up)}</aside>` : ''}
 </div>
-<footer class="foot">笔记出自 <a href="${GH}" target="_blank" rel="noopener">github.com/${UP.repository}</a>（提交 <code>${C7}</code>，${UP.date}），署名 Claude，作者称之为粗糙的工作笔记、按原样公开，以 MIT 或 CC0 授权。导读为本站所写，其中的结论都是笔记的主张。</footer>
+<footer class="foot">笔记出自 <a href="${GH}" target="_blank" rel="noopener">github.com/${UP.repository}</a>（提交 <code>${C7}</code>，${UP.date}），署名 Claude，作者称之为粗糙的工作笔记、按原样公开，以 MIT 或 CC0 授权。导读为本站所写（<a href="https://github.com/OmniCAS/crypto-notes-guide" target="_blank" rel="noopener">源码</a>），其中的结论都是笔记的主张。</footer>
 <script src="${up}assets/app.js"></script>
 </body></html>
 `;
